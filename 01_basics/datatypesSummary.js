@@ -36,3 +36,31 @@ const myFunction = function(){
     console.log("Hello World");
 }
 console.log(typeof myFunction);
+
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack(Primitive), Heap(Non-Primitive)
+
+let myYoutubeName = "hiteshchoudhry.com" // stack 
+
+let anotherName = myYoutubeName
+anotherName = "chaiaurcode"
+
+console.log(anotherName); // chaiaurcode 
+console.log(myYoutubeName); // hiteshchoudhry.com
+
+// In stack a copy is made rather than giving both the variables the same memory location
+
+let user = {
+    email: "user@gmail.com",
+    upi: "user@ybl"                 // user name is in stack
+    // but the value passes is in the heap. The name points to the heap area.
+}
+
+let user1 = user  // user1 from stack references the same data in heap from user
+
+user1.email = "pranav@google.com" // email changes for both
+console.log(user);
+console.log(user1); 
+
