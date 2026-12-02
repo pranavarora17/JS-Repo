@@ -33,11 +33,12 @@ const myHeroes = ["ironMan","thor"]
 
 console.log("A ",myArr);
 
-const myn1 = myArr.slice(1,3)
-
+const myn1 = myArr.slice(1,3) // slices leaves orignal array untouched
+// [inclusice,exclusive)
 console.log(myn1);
 console.log("B ",myArr);
 
-const myn2 = myArr.splice(1,3)
+const myn2 = myArr.splice(1,3) // splice changes the orignal array
+//[inclusive,inclusive]
 console.log(myn2);
 console.log("C ",myArr);
